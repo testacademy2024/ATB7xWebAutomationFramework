@@ -1,6 +1,3 @@
-package com.thetestingacademy.tests.sample;
-
-import com.thetestingacademy.driver.DriverManager;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -10,16 +7,10 @@ import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
 public class TestVWOLogin {
-    @BeforeTest
-    public void setup()
-    {
-        DriverManager.init(); //className dot methodName
-    }
 
     @Test
     public void testLoginNegativeVWO() {
 
-        WebDriver driver = DriverManager.getDriver();
         driver.get("https://app.vwo.com");
         System.out.println(driver.getTitle());
         Assert.assertEquals(driver.getTitle(), "Login - VWO");
