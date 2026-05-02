@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ATB7xWebAutomationFramework"
+           tests="1"
+           failures="0"
+           errors="0"
+           skipped="0"
+           time="25.803">
+    <properties></properties>
+
+
+
+            <testcase
+                name="testLoginNegativeVWO"
+                time="25.803"
+                classname="com.thetestingacademy.tests.sample.TestVWOLogin">
+            </testcase>
+</testsuite>

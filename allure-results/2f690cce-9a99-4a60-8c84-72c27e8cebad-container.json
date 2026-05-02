@@ -1,0 +1,1 @@
+{"uuid":"2f690cce-9a99-4a60-8c84-72c27e8cebad","name":"ATB7xWebAutomationFramework","children":["7ceaad4e-5e41-4337-9b69-b872090f0b04"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1777722020229,"stop":1777722025834}],"afters":[],"start":1777722020182,"stop":1777722040977}
